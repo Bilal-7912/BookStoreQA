@@ -29,3 +29,4 @@ Feature: Non-Functional Quality Verification
     When the user tabs through navigation links, search input, and book cards
     Then every interactive control should have a visible focus indicator
     And every book cover image should include descriptive alt text compliant with WCAG 2.1 AA
+

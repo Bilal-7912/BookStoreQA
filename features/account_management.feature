@@ -14,3 +14,4 @@ Feature: Customer Account Management
     Given the registered user has at least 1 completed order
     When the user navigates to the "Order History" page
     Then the system should list past orders with Order ID, order date, total amount, and fulfillment status
+
